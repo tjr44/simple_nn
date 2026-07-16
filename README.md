@@ -6,7 +6,9 @@
   we can implement.
 
  `
- from simple_nn import use_simple_nn
+ from simple_nn import build 
  `
+ 
+ ##### using build module to create a neural network of n number of layers with thin architecture. by utililizing 'SeQ' functionality....
 
  ##### import above dependencey in you code python script like this you can able access iterative model creation functionality.
